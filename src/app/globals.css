@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --paper: #f7f5ef;
+  --paper-deep: #efece2;
+  --ink: #163b31;
+  --forest: #103b30;
+  --forest-deep: #092c24;
+  --gold: #c7a66a;
+  --muted: #748078;
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { color: #fff; background: #527b65; }
+.section-shell { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.hero-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgb(231 207 157 / 10%) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+.hero-glow { background: radial-gradient(ellipse at 52% 42%, rgb(195 166 105 / 15%), transparent 58%); }
+.ornament-ring { border: 1px solid rgb(224 199 147 / 22%); border-radius: 9999px; }
+.reciter-art::before, .reciter-art::after { position: absolute; inset: 0; content: ""; pointer-events: none; }
+.reciter-art::before { background-image: radial-gradient(circle at 1px 1px, rgb(255 255 255 / 24%) 1px, transparent 0); background-size: 17px 17px; opacity: .35; }
+.reciter-art::after { background: linear-gradient(145deg, rgb(255 255 255 / 20%), transparent 55%, rgb(20 40 30 / 15%)); }
+.reciter-art-sage { background: linear-gradient(145deg, #91a28a, #526e5b); }
+.reciter-art-sand { background: linear-gradient(145deg, #c9ae7e, #8f7958); }
+.reciter-art-olive { background: linear-gradient(145deg, #8d9a72, #536449); }
+.reciter-art-clay { background: linear-gradient(145deg, #b88d72, #795f50); }
+.art-ring { border-color: rgb(255 255 255 / 30%); }
+.fade-up { animation: fade-up .8s cubic-bezier(.2,.7,.25,1) both; }
+.fade-up-delay { animation-delay: .14s; }
+@keyframes fade-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

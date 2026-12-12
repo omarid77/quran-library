@@ -1,0 +1,68 @@
+[
+  {
+    "reciterId": 1,
+    "reciterName": "إبراهيم الأخضر",
+    "candidates": []
+  },
+  {
+    "reciterId": 10,
+    "reciterName": "أكرم العلاقمي",
+    "candidates": []
+  },
+  {
+    "reciterId": 100,
+    "reciterName": "ماجد العنزي",
+    "candidates": []
+  },
+  {
+    "reciterId": 102,
+    "reciterName": "ماهر المعيقلي",
+    "candidates": [
+      {
+        "title": "File:Maher Al Mueaqly.png",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Maher_Al_Mueaqly.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maher_Al_Mueaqly.png",
+        "license": "CC BY-SA 3.0",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%D8%A3%D8%AD%D9%85%D8%AF_%D8%B2%D9%8A%D9%86\" title=\"User:أحمد زين\">وليد أيوب</a>",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>"
+      },
+      {
+        "title": "File:نسخة أيمن خطباء عرفة.svg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D9%86%D8%B3%D8%AE%D8%A9_%D8%A3%D9%8A%D9%85%D9%86_%D8%AE%D8%B7%D8%A8%D8%A7%D8%A1_%D8%B9%D8%B1%D9%81%D8%A9.svg/960px-%D9%86%D8%B3%D8%AE%D8%A9_%D8%A3%D9%8A%D9%85%D9%86_%D8%AE%D8%B7%D8%A8%D8%A7%D8%A1_%D8%B9%D8%B1%D9%81%D8%A9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%B3%D8%AE%D8%A9_%D8%A3%D9%8A%D9%85%D9%86_%D8%AE%D8%B7%D8%A8%D8%A7%D8%A1_%D8%B9%D8%B1%D9%81%D8%A9.svg",
+        "license": "CC BY-SA 4.0",
+        "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q120907380\" class=\"extiw\" title=\"d:Q120907380\"><span title=\"Writer, researcher, and Wikipedian\">Ayman dhū alghiná</span></a></bdi>",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>"
+      },
+      {
+        "title": "File:Maher al-Mu'aiqali leading prayer in the Sultan Salahuddin Abdul Aziz Mosque.webm",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Maher_al-Mu%27aiqali_leading_prayer_in_the_Sultan_Salahuddin_Abdul_Aziz_Mosque.webm/960px-Maher_al-Mu%27aiqali_leading_prayer_in_the_Sultan_Salahuddin_Abdul_Aziz_Mosque.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maher_al-Mu%27aiqali_leading_prayer_in_the_Sultan_Salahuddin_Abdul_Aziz_Mosque.webm",
+        "license": "CC BY 3.0",
+        "artist": "Maher al-Mu'aiqali",
+        "credit": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=k2Zfnq3YUWk\"><bdi lang=\"\">الشيخ د. ماهر المعيقلي يُحبر مُتأثراً بمسجد السلطان صلاح الدين عبدالعزيز بماليزيا | مغرب ٨-٤-١٤٤٦هـ</bdi></a> – View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=k2Zfnq3YUWk\">archive.org</a></bdi>"
+      },
+      {
+        "title": "File:Maher Al Mueaqly.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Maher_Al_Mueaqly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maher_Al_Mueaqly.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%87%D9%8A%D8%AB%D9%85_%D8%A7%D9%84%D8%AF%D8%AE%D9%8A%D9%86\" title=\"User:الشيخ هيثم الدخين\">الشيخ هيثم الدخين</a>",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>"
+      },
+      {
+        "title": "File:Professor Maher Al-Mu'aiqly.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Professor_Maher_Al-Mu%27aiqly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Professor_Maher_Al-Mu%27aiqly.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Real_avdulmouhd&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Real avdulmouhd (page does not exist)\">Real avdulmouhd</a>",
+        "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>"
+      }
+    ]
+  },
+  {
+    "reciterId": 104,
+    "reciterName": "محمد الأيراوي",
+    "candidates": []
+  }
+]
