@@ -11,6 +11,7 @@ import { SearchSection } from "@/components/search-section";
 import { copy, type Language } from "@/lib/site-data";
 import type { Reciter, Surah } from "@/lib/mp3quran";
 import { getLanguageSnapshot, getServerLanguageSnapshot, setStoredLanguage, subscribeToLanguage } from "@/lib/language-store";
+import { AdSlot } from "@/components/ad-slot";
 
 const EMPTY_RECITERS: Reciter[] = [];
 const EMPTY_SURAHS: Surah[] = [];
@@ -93,7 +94,9 @@ export default function Home() {
       <Header language={language} onLanguageChange={setStoredLanguage} t={t} />
       <main>
         <Hero language={language} t={t} onPlay={() => { if (allReciters[0]) playReciter(allReciters[0]); }} />
+        <AdSlot placement="home_hero" language={language} className="-mt-6 mb-6 relative z-10" />
         <SearchSection language={language} query={query} onQueryChange={setQuery} t={t} />
+        <AdSlot placement="home_featured" language={language} className="pt-10" />
         <FeaturedReciters
           language={language}
           reciters={featuredReciters}
@@ -106,6 +109,7 @@ export default function Home() {
           onPlay={playReciter}
           t={t}
         />
+
         <PopularSurahs
           language={language}
           surahs={surahs}
@@ -114,6 +118,7 @@ export default function Home() {
           t={t}
         />
       </main>
+      <AdSlot placement="footer" language={language} className="pb-10" />
       <Footer language={language} t={t} />
     </div>
   );

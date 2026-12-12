@@ -28,6 +28,10 @@ export function AdminHome({ email }: { email: string }) {
               <p className="mt-2 break-all text-sm font-medium text-[#163b31]" dir="ltr">{email}</p>
             </div>
 
+            <Link href="/admin/ads" className="mt-7 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#103b30] px-5 py-3 text-sm font-semibold text-[#fffdf7] hover:bg-[#174c3d]">
+              {copy.language === "English" ? "الإعلانات" : "Advertisements"}
+            </Link>
+
             <form action={logoutAdminAction} className="mt-7">
               <button type="submit" className="inline-flex min-h-12 items-center justify-center rounded-xl border border-[#d4c7a8] px-5 py-3 text-sm font-semibold text-[#725b31] transition hover:bg-[#f7f2e8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b08e52]">
                 {copy.logout}
