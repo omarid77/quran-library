@@ -1,4 +1,6 @@
+
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { LanguageDirection } from "@/components/language-direction";
 import { AudioPlayerProvider } from "@/components/audio-player";
 import "./globals.css";
@@ -21,5 +23,17 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="ar" dir="rtl"><body><LanguageDirection><AudioPlayerProvider>{children}</AudioPlayerProvider></LanguageDirection></body></html>;
+  return (
+    <html lang="ar" dir="rtl">
+      <body>
+        <LanguageDirection>
+          <AudioPlayerProvider>
+            {children}
+          </AudioPlayerProvider>
+        </LanguageDirection>
+
+        <Analytics />
+      </body>
+    </html>
+  );
 }
